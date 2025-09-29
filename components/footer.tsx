@@ -1,0 +1,101 @@
+import { Phone, Mail, MapPin, Facebook, Linkedin, Instagram } from "lucide-react"
+
+export function Footer() {
+  return (
+    <footer className="bg-primary text-primary-foreground">
+      <div className="container mx-auto px-4 py-16">
+        <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+          <div className="space-y-6">
+            <div className="flex items-center space-x-2">
+              <Phone className="h-8 w-8" />
+              <span className="text-2xl font-bold">GAE Call</span>
+            </div>
+            <p className="text-primary-foreground/80 leading-relaxed">
+              Votre partenaire de confiance pour tous vos besoins de centre d'appel à Casablanca. Excellence et
+              professionnalisme garantis.
+            </p>
+            <div className="flex space-x-4">
+              <Facebook className="h-6 w-6 hover:text-primary-foreground/80 cursor-pointer transition-colors" />
+              <Linkedin className="h-6 w-6 hover:text-primary-foreground/80 cursor-pointer transition-colors" />
+              <Instagram className="h-6 w-6 hover:text-primary-foreground/80 cursor-pointer transition-colors" />
+            </div>
+          </div>
+
+          <div className="space-y-6">
+            <h3 className="text-lg font-semibold">Services</h3>
+            <ul className="space-y-3 text-primary-foreground/80">
+              <li>
+                <a href="#" className="hover:text-primary-foreground transition-colors">
+                  Émission d'appels
+                </a>
+              </li>
+              <li>
+                <a href="#" className="hover:text-primary-foreground transition-colors">
+                  Réception d'appels
+                </a>
+              </li>
+              <li>
+                <a href="#" className="hover:text-primary-foreground transition-colors">
+                  Support client
+                </a>
+              </li>
+              <li>
+                <a href="#" className="hover:text-primary-foreground transition-colors">
+                  Télémarketing
+                </a>
+              </li>
+            </ul>
+          </div>
+
+          <div className="space-y-6">
+            <h3 className="text-lg font-semibold">Entreprise</h3>
+            <ul className="space-y-3 text-primary-foreground/80">
+              <li>
+                <a href="#apropos" className="hover:text-primary-foreground transition-colors">
+                  À propos
+                </a>
+              </li>
+              <li>
+                <a href="#" className="hover:text-primary-foreground transition-colors">
+                  Notre équipe
+                </a>
+              </li>
+              <li>
+                <a href="#" className="hover:text-primary-foreground transition-colors">
+                  Carrières
+                </a>
+              </li>
+              <li>
+                <a href="#" className="hover:text-primary-foreground transition-colors">
+                  Actualités
+                </a>
+              </li>
+            </ul>
+          </div>
+
+          <div className="space-y-6">
+            <h3 className="text-lg font-semibold">Contact</h3>
+            <div className="space-y-4 text-primary-foreground/80">
+              <div className="flex items-center space-x-3">
+                <MapPin className="h-5 w-5" />
+                <span>Maarif, Casablanca</span>
+              </div>
+              <div className="flex items-center space-x-3">
+                <Phone className="h-5 w-5" />
+                <span>+212 5 22 XX XX XX</span>
+              </div>
+              <div className="flex items-center space-x-3">
+                <Mail className="h-5 w-5" />
+                <span>contact@gaecall.ma</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div className="border-t border-primary-foreground/20 mt-12 pt-8 text-center text-primary-foreground/60">
+          <p>&copy; 2025 GAE Call. Tous droits réservés. | Politique de confidentialité | Mentions légales</p>
+        </div>
+      </div>
+    </footer>
+  )
+}
