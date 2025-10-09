@@ -35,7 +35,7 @@ export function ContactSection() {
     <section id="contact" className="py-20 bg-muted/30">
       <div className="container mx-auto px-4">
         <div className="text-center mb-16">
-          <h2 className="text-3xl md:text-5xl font-bold text-balance mb-6">Parlons de votre projet</h2>
+          <h2 className="text-3xl md:text-5xl font-bold text-balance mb-6 text-primary">Parlons de votre projet</h2>
           <p className="text-xl text-muted-foreground max-w-3xl mx-auto text-pretty">
             Prêt à faire passer votre service client au niveau supérieur ? Contactez-nous dès aujourd'hui pour un devis
             personnalisé.
@@ -57,8 +57,7 @@ export function ContactSection() {
                 <Phone className="h-6 w-6 text-primary mt-1" />
                 <div>
                   <div className="font-semibold">Téléphone</div>
-                  <div className="text-muted-foreground">+212 5 22 XX XX XX</div>
-                  <div className="text-muted-foreground">+212 6 XX XX XX XX</div>
+                  <div className="text-muted-foreground">+212 5 22 23 19 95</div>
                 </div>
               </div>
 
@@ -66,17 +65,23 @@ export function ContactSection() {
                 <Mail className="h-6 w-6 text-primary mt-1" />
                 <div>
                   <div className="font-semibold">Email</div>
-                  <div className="text-muted-foreground">contact@gaecall.ma</div>
-                  <div className="text-muted-foreground">commercial@gaecall.ma</div>
+                  <div className="text-muted-foreground">contact@callgae.com</div>
+                  <div className="text-muted-foreground">recrutement@callgae.com</div>
                 </div>
               </div>
 
               <div className="flex items-start space-x-4">
-                <MapPin className="h-6 w-6 text-primary mt-1" />
+                <a
+                  href="https://maps.app.goo.gl/PT3UyNCk63Dt6nEBA"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  <MapPin className="h-6 w-6 text-primary mt-1" />
+                </a>
                 <div>
                   <div className="font-semibold">Adresse</div>
                   <div className="text-muted-foreground">
-                    Quartier Maarif
+                    Bd d'Anfa,20250
                     <br />
                     Casablanca, Maroc
                   </div>

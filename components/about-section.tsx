@@ -8,7 +8,7 @@ export function AboutSection() {
         <div className="grid lg:grid-cols-2 gap-16 items-center">
           <div className="space-y-8">
             <div className="space-y-6">
-              <h2 className="text-3xl md:text-5xl font-bold text-balance">
+              <h2 className="text-3xl md:text-5xl font-bold text-balance text-primary">
                 Une approche globale pour un service d'excellence
               </h2>
               <p className="text-lg text-muted-foreground leading-relaxed">

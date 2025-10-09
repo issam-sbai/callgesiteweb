@@ -7,10 +7,13 @@ import { Suspense } from "react"
 import "./globals.css"
 
 export const metadata: Metadata = {
-  title: "GAE Call - Centre d'Appel Professionnel à Casablanca",
+  title: "GAE Call ",
   description:
     "GAE Call, votre centre d'appel de confiance à Maarif, Casablanca. Services d'émission et réception d'appels professionnels pour développer votre entreprise.",
   generator: "v0.app",
+    icons: {
+    icon: "/svgviewer-output.svg", 
+  },
 }
 
 export default function RootLayout({

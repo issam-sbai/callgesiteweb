@@ -25,22 +25,22 @@ export function Footer() {
             <h3 className="text-lg font-semibold">Services</h3>
             <ul className="space-y-3 text-primary-foreground/80">
               <li>
-                <a href="#" className="hover:text-primary-foreground transition-colors">
+                <a href="/services" className="hover:text-primary-foreground transition-colors">
                   Émission d'appels
                 </a>
               </li>
               <li>
-                <a href="#" className="hover:text-primary-foreground transition-colors">
+                <a href="/services" className="hover:text-primary-foreground transition-colors">
                   Réception d'appels
                 </a>
               </li>
               <li>
-                <a href="#" className="hover:text-primary-foreground transition-colors">
+                <a href="/services" className="hover:text-primary-foreground transition-colors">
                   Support client
                 </a>
               </li>
               <li>
-                <a href="#" className="hover:text-primary-foreground transition-colors">
+                <a href="/services" className="hover:text-primary-foreground transition-colors">
                   Télémarketing
                 </a>
               </li>
@@ -51,23 +51,24 @@ export function Footer() {
             <h3 className="text-lg font-semibold">Entreprise</h3>
             <ul className="space-y-3 text-primary-foreground/80">
               <li>
-                <a href="#apropos" className="hover:text-primary-foreground transition-colors">
-                  À propos
+                <a href="/qui-sommes-nous" className="hover:text-primary-foreground transition-colors">
+                  Qui sommes-nous
                 </a>
               </li>
               <li>
-                <a href="#" className="hover:text-primary-foreground transition-colors">
+                <a href="/comment-ca-marche" className="hover:text-primary-foreground transition-colors">
+                  Comment ça marche
+                </a>
+              </li>
+              <li>
+                <a href="/qui-sommes-nous#team" className="hover:text-primary-foreground transition-colors">
                   Notre équipe
                 </a>
               </li>
+
               <li>
-                <a href="#" className="hover:text-primary-foreground transition-colors">
-                  Carrières
-                </a>
-              </li>
-              <li>
-                <a href="#" className="hover:text-primary-foreground transition-colors">
-                  Actualités
+                <a href="/services" className="hover:text-primary-foreground transition-colors">
+                  Nos Services
                 </a>
               </li>
             </ul>
@@ -77,16 +78,22 @@ export function Footer() {
             <h3 className="text-lg font-semibold">Contact</h3>
             <div className="space-y-4 text-primary-foreground/80">
               <div className="flex items-center space-x-3">
-                <MapPin className="h-5 w-5" />
+                <a
+                  href="https://maps.app.goo.gl/PT3UyNCk63Dt6nEBA"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  <MapPin className="h-6 w-6  mt-1" />
+                </a>
                 <span>Maarif, Casablanca</span>
               </div>
               <div className="flex items-center space-x-3">
                 <Phone className="h-5 w-5" />
-                <span>+212 5 22 XX XX XX</span>
+                <span>+212 5 22 23 19 95</span>
               </div>
               <div className="flex items-center space-x-3">
                 <Mail className="h-5 w-5" />
-                <span>contact@gaecall.ma</span>
+                <span>contact@callgae.com</span>
               </div>
             </div>
           </div>

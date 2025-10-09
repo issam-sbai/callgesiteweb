@@ -3,29 +3,37 @@ import { ArrowRight, Phone, Users, Clock } from "lucide-react"
 
 export function HeroSection() {
   return (
-    <section id="accueil" className="pt-24 pb-16 bg-gradient-to-br from-background via-muted/30 to-accent/20">
+    <section id="accueil" className="pt-26 pb-16 bg-gradient-to-br from-background via-muted/30 to-accent/20">
       <div className="container mx-auto px-4">
         <div className="grid lg:grid-cols-2 gap-12 items-center">
           <div className="space-y-8">
             <div className="space-y-4">
               <h1 className="text-4xl md:text-6xl font-bold text-balance leading-tight">
-                GAE Call est votre partenaire de confiance pour tous vos{" "}
-                <span className="text-primary">besoins d'appels</span>
+                {/* GAE Call est votre partenaire de confiance pour tous vos{" "}
+                <span className="text-primary">besoins d'appels</span> */}
+                Call GAE, votre partenaire de <span className="text-primary">confiance</span> en centre d’appel et  {" "}
+                <span className="text-primary">service client externalisé.</span>
               </h1>
               <p className="text-xl text-muted-foreground text-pretty leading-relaxed">
-                Basé à Maarif, Casablanca, nous offrons des services d'émission et de réception d'appels professionnels
-                pour développer votre entreprise avec excellence.
+                Basé au Maroc, nous accompagnons les entreprises locales et
+                internationales en externalisant leur service client, en menant des
+                campagnes de téléprospection efficaces et en assurant un support disponible en plusieurs langues.
               </p>
             </div>
 
             <div className="flex flex-col sm:flex-row gap-4">
-              <Button size="lg" className="bg-primary text-primary-foreground hover:bg-primary/90">
-                Commencer maintenant
-                <ArrowRight className="ml-2 h-5 w-5" />
-              </Button>
-              <Button size="lg" variant="outline">
-                En savoir plus
-              </Button>
+              <a href="#contact">
+                <Button size="lg" className="bg-primary text-primary-foreground hover:bg-primary/90">
+                  Commencer maintenant
+                  <ArrowRight className="ml-2 h-5 w-5" />
+                </Button>
+              </a>
+              <a href="/comment-ca-marche">
+                <Button size="lg" variant="outline">
+                  En savoir plus
+                </Button>
+              </a>
+
             </div>
 
             <div className="grid grid-cols-3 gap-6 pt-8">
