@@ -10,6 +10,7 @@ import Link from "next/link";
 import { Card, CardContent } from "@/components/ui/card"
 import { PhoneCall, PhoneIncoming, Headphones, BarChart3, Shield, Clock } from "lucide-react"
 import { Globe, BarChart, } from "lucide-react";
+import LogoSlider from "./logoSlider";
 
 
 const services = [
@@ -121,7 +122,7 @@ export default function InfogaePage() {
                     </div>
                 </section>
             </div>
-
+            <LogoSlider />
             {/* CTA */}
             <div className="px-2 md:px-20 py-16 bg-muted/30">
                 <div className="mx-auto text-center bg-primary text-primary-foreground rounded-2xl p-10 shadow-lg mb-16">

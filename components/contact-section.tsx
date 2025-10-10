@@ -52,55 +52,72 @@ export function ContactSection() {
               </p>
             </div>
 
-            <div className="space-y-6">
-              <div className="flex items-start space-x-4">
-                <Phone className="h-6 w-6 text-primary mt-1" />
-                <div>
-                  <div className="font-semibold">Téléphone</div>
-                  <div className="text-muted-foreground">+212 5 22 23 19 95</div>
+            <div className="flex flex-col md:flex-row items-start justify-between gap-8 mt-8">
+              <div className="space-y-6 flex-1">
+                <div className="flex items-start space-x-4">
+                  <Phone className="h-6 w-6 text-primary mt-1" />
+                  <div>
+                    <div className="font-semibold">Téléphone</div>
+                    <div className="text-muted-foreground">+212 5 22 23 19 95</div>
+                  </div>
                 </div>
-              </div>
 
-              <div className="flex items-start space-x-4">
-                <Mail className="h-6 w-6 text-primary mt-1" />
-                <div>
-                  <div className="font-semibold">Email</div>
-                  <div className="text-muted-foreground">contact@callgae.com</div>
-                  <div className="text-muted-foreground">recrutement@callgae.com</div>
+                <div className="flex items-start space-x-4">
+                  <Mail className="h-6 w-6 text-primary mt-1" />
+                  <div>
+                    <div className="font-semibold">Email</div>
+                    <div className="text-muted-foreground">contact@callgae.com</div>
+                    <div className="text-muted-foreground">recrutement@callgae.com</div>
+                  </div>
                 </div>
-              </div>
 
-              <div className="flex items-start space-x-4">
-                <a
-                  href="https://maps.app.goo.gl/PT3UyNCk63Dt6nEBA"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                >
-                  <MapPin className="h-6 w-6 text-primary mt-1" />
-                </a>
-                <div>
-                  <div className="font-semibold">Adresse</div>
-                  <div className="text-muted-foreground">
-                    Bd d'Anfa,20250
-                    <br />
-                    Casablanca, Maroc
+                <div className="flex items-start space-x-4">
+                  <a
+                    href="https://maps.app.goo.gl/PT3UyNCk63Dt6nEBA"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    <MapPin className="h-6 w-6 text-primary mt-1" />
+                  </a>
+                  <div>
+                    <div className="font-semibold">Adresse</div>
+                    <div className="text-muted-foreground">
+                      Bd d'Anfa, 20250
+                      <br />
+                      Casablanca, Maroc
+                    </div>
+                  </div>
+                </div>
+
+                <div className="flex items-start space-x-4">
+                  <Clock className="h-6 w-6 text-primary mt-1" />
+                  <div>
+                    <div className="font-semibold">Horaires</div>
+                    <div className="text-muted-foreground">
+                      Lun - Ven: 8h00 - 18h00
+                      <br />
+                      Sam: 9h00 - 13h00
+                    </div>
                   </div>
                 </div>
               </div>
 
-              <div className="flex items-start space-x-4">
-                <Clock className="h-6 w-6 text-primary mt-1" />
-                <div>
-                  <div className="font-semibold">Horaires</div>
-                  <div className="text-muted-foreground">
-                    Lun - Ven: 8h00 - 18h00
-                    <br />
-                    Sam: 9h00 - 13h00
-                  </div>
-                </div>
+              {/* Right: Embedded Map */}
+              <div className="flex-1 w-full md:w-[50%] h-[350px] rounded-xl overflow-hidden shadow-lg">
+                <iframe
+                  src="https://www.google.com/maps?q=33.590635,-7.636642&hl=fr&z=16&output=embed"
+                  width="100%"
+                  height="100%"
+                  style={{ border: 0 }}
+                  allowFullScreen
+                  loading="lazy"
+                  referrerPolicy="no-referrer-when-downgrade"
+                ></iframe>
               </div>
             </div>
+
           </div>
+
 
           <Card className="border-border bg-card">
             <CardContent className="p-8">

@@ -60,7 +60,10 @@ export function Header() {
         <div className="container mx-auto px-4 py-4">
           <div className="flex items-center justify-between">
             <div className="flex items-center">
+              <a href="/#accueil">
               <Image src="/image1.svg" alt="GAE Call Center" width={120} height={40} className="h-17 w-auto" />
+
+              </a>
             </div>
 
             <nav className="hidden md:flex items-center space-x-8">
