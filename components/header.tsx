@@ -86,8 +86,8 @@ export function Header() {
               >
                 Postuler
               </Button>
-              <Button asChild className="bg-primary text-primary-foreground hover:bg-primary/90">
-                <a href="/#contact">Devis gratuit</a>
+              <Button asChild className="bg-primary text-primary-foreground hover:bg-primary">
+                <a href="/#contact" className="text-primary-foreground">Devis gratuit</a>
               </Button>
             </nav>
 

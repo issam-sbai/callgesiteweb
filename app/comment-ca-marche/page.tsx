@@ -90,16 +90,16 @@ export default function InfogaePage() {
                                     <h2 className="text-3xl md:text-4xl font-bold text-balance  text-primary">
                                         Comment ça marche avec Call GAE ?
                                     </h2>
-                                    <p className="text-lg text-muted-foreground leading-relaxed">
+                                    <p className="text-lg text-gray-900 leading-relaxed">
                                         Chez Call GAE, nous simplifions l’externalisation de votre service client et de vos campagnes téléphoniques.
                                         Notre méthode repose sur un processus clair, rapide et efficace pour vous garantir des résultats mesurables dès les premières semaines.
                                     </p>
-                                    <p className="text-xl text-muted-foreground text-primary max-w-3xl mx-auto">
+                                    <p className="text-xl text-gray-900 text-primary max-w-3xl mx-auto">
                                         <b>
                                             Pourquoi notre méthode fonctionne ?
                                         </b>
                                     </p>
-                                    <ul className="list-disc pl-5 space-y-2 text-muted-foreground leading-relaxed">
+                                    <ul className="list-disc pl-5 space-y-2 text-gray-900 leading-relaxed">
                                         <li>Une mise en place rapide (quelques jours suffisent pour lancer un projet)</li>
                                         <li>Des KPI clairs pour mesurer la performance</li>
                                         <li>Une équipe qualifiée et multilingue à votre disposition</li>
@@ -123,7 +123,7 @@ export default function InfogaePage() {
                         <h2 className="text-3xl font-bold text-primary">
                             Notre Processus en 5 Étapes
                         </h2>
-                        <p className="text-gray-600 mt-4 max-w-2xl mx-auto">
+                        <p className="text-gray-950 mt-4 max-w-2xl mx-auto">
                             Découvrez comment nous transformons vos besoins en solutions concrètes et performantes.
                         </p>
                     </div>
@@ -135,11 +135,11 @@ export default function InfogaePage() {
                             <h3 className="text-xl font-semibold mb-4 text-card-foreground group-hover:text-white">
                                 <span className="text-primary group-hover:text-white">Étape 1</span> – Analyse gratuite de vos besoins
                             </h3>
-                            <p className="text-muted-foreground leading-relaxed group-hover:text-white">
+                            <p className="text-gray-900 leading-relaxed group-hover:text-white">
                                 Nous commençons par un échange pour comprendre vos objectifs : volume d’appels,
                                 langues nécessaires, horaires, et type de service (prospection, support, SAV).
                             </p>
-                            <p className="text-muted-foreground leading-relaxed group-hover:text-white">
+                            <p className="text-gray-900 leading-relaxed group-hover:text-white">
                                 Cette étape nous permet de définir une stratégie adaptée à votre entreprise.
                             </p>
                         </div>
@@ -149,15 +149,15 @@ export default function InfogaePage() {
                             <h3 className="text-xl font-semibold mb-4 text-card-foreground group-hover:text-white">
                                 <span className="text-primary group-hover:text-white">Étape 2</span> – Proposition sur mesure
                             </h3>
-                            <p className="text-muted-foreground leading-relaxed group-hover:text-white">
+                            <p className="text-gray-900 leading-relaxed group-hover:text-white">
                                 Nous élaborons une offre personnalisée qui inclut :
                             </p>
-                            <ul className="list-disc list-inside leading-relaxed mb-2 group-hover:text-white">
+                            <ul className="list-disc list-inside leading-relaxed text-gray-900 mb-2 group-hover:text-white">
                                 <li>Le dimensionnement de l’équipe</li>
                                 <li>Les outils technologiques adaptés</li>
                                 <li>Les indicateurs de performance (KPI) à suivre</li>
                             </ul>
-                            <p className="text-muted-foreground leading-relaxed group-hover:text-white mb-2">
+                            <p className="text-gray-900 leading-relaxed group-hover:text-white mb-2">
                                 Vous recevez une proposition claire et alignée avec vos objectifs et votre budget.
                             </p>
                         </div>
@@ -167,11 +167,11 @@ export default function InfogaePage() {
                             <h3 className="text-xl font-semibold mb-4 text-card-foreground group-hover:text-white">
                                 <span className="text-primary group-hover:text-white">Étape 3</span> – Mise en place d’une équipe dédiée
                             </h3>
-                            <p className="text-muted-foreground leading-relaxed mb-2 group-hover:text-white">
+                            <p className="text-gray-900 leading-relaxed mb-2 group-hover:text-white">
                                 Nous sélectionnons et formons des conseillers spécialisés selon votre secteur
                                 (B2B, B2C, e-commerce, assurances, etc.).
                             </p>
-                            <p className="text-muted-foreground leading-relaxed mb-2 group-hover:text-white">
+                            <p className="text-gray-900 leading-relaxed mb-2 group-hover:text-white">
                                 Chaque client dispose d’une équipe dédiée, supervisée par un chef de projet qui garantit
                                 la qualité et la performance.
                             </p>
@@ -182,14 +182,14 @@ export default function InfogaePage() {
                             <h3 className="text-xl font-semibold mb-4 text-card-foreground group-hover:text-white">
                                 <span className="text-primary group-hover:text-white">Étape 4</span> – Lancement de vos campagnes
                             </h3>
-                            <p className="text-muted-foreground leading-relaxed mb-2 group-hover:text-white">
+                            <p className="text-gray-900 leading-relaxed mb-2 group-hover:text-white">
                                 Vos opérations démarrent rapidement :
                             </p>
-                            <ul className="list-disc list-inside leading-relaxed mb-2 group-hover:text-white">
+                            <ul className="list-disc list-inside text-gray-900 leading-relaxed mb-2 group-hover:text-white">
                                 <li>Appels sortants : téléprospection, qualification de leads, prise de rendez-vous</li>
                                 <li>Appels entrants : service après-vente, hotline, support client multilingue</li>
                             </ul>
-                            <p className="text-muted-foreground leading-relaxed mb-2 group-hover:text-white">
+                            <p className="text-gray-900 leading-relaxed mb-2 group-hover:text-white">
                                 Nous mettons en place des outils de suivi pour garantir la fluidité des campagnes.
                             </p>
                         </div>
@@ -199,11 +199,11 @@ export default function InfogaePage() {
                             <h3 className="text-xl font-semibold mb-4 text-card-foreground group-hover:text-white">
                                 <span className="text-primary group-hover:text-white">Étape 5</span> – Suivi et optimisation continue
                             </h3>
-                            <p className="text-muted-foreground leading-relaxed mb-2 group-hover:text-white">
+                            <p className="text-gray-900 leading-relaxed mb-2 group-hover:text-white">
                                 Nous assurons un reporting détaillé et régulier : taux de décroché, durée moyenne des
                                 appels, satisfaction client, taux de conversion.
                             </p>
-                            <p className="text-muted-foreground leading-relaxed mb-2 group-hover:text-white">
+                            <p className="text-gray-900 leading-relaxed mb-2 group-hover:text-white">
                                 Ces données nous permettent d’ajuster en permanence la stratégie afin d’améliorer vos
                                 résultats et votre retour sur investissement (ROI).
                             </p>

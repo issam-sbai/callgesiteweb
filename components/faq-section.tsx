@@ -62,14 +62,14 @@ function FAQItem({ faq }: { faq: FAQ }) {
             <h3 className="text-lg font-semibold text-card-foreground">{faq.question}</h3>
           </div>
           {open ? (
-            <ChevronUp className="h-5 w-5 text-muted-foreground" />
+            <ChevronUp className="h-5 w-5 text-gray-800" />
           ) : (
-            <ChevronDown className="h-5 w-5 text-muted-foreground" />
+            <ChevronDown className="h-5 w-5 text-gray-800" />
           )}
         </button>
 
         {open && (
-          <div className="mt-4 text-muted-foreground leading-relaxed whitespace-pre-line">
+          <div className="mt-4 text-gray-800 leading-relaxed whitespace-pre-line">
             {faq.answer}
           </div>
         )}
@@ -85,7 +85,7 @@ export function FAQSection() {
       <div className="container mx-auto px-4">
         <div className="text-center mb-16">
           <h2 className="text-3xl md:text-5xl font-bold mb-6 text-primary">FAQ</h2>
-          <p className="text-xl text-muted-foreground max-w-3xl mx-auto">
+          <p className="text-xl text-gray-800 max-w-3xl mx-auto">
             Cliquez sur une question pour afficher la réponse.
           </p>
         </div>
