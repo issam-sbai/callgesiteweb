@@ -52,7 +52,7 @@ const services = [
 export default function InfogaePage() {
     return (
         <>
-            <div className="px-4 md:px-20 py-16 bg-muted/30">
+            <div className="px-4 md:px-20 py-16 bg-gray-100">
                 <div>
                     <Header />
                     {/* <section className="relative bg-gradient-to-r rounded- py-20">
@@ -95,8 +95,8 @@ export default function InfogaePage() {
                 </div>
             </div>
 
-            <div className="px-4 md:px-20  bg-muted/30">
-                <section id="services" className="py-5 bg-muted/30">
+            <div className="px-4 md:px-20  bg-gray-100">
+                <section id="services" className="py-5 bg-gray-100">
                     <div className="container mx-auto px-4">
                         <div className="mb-16">
                             <h2 className="text-3xl md:text-5xl font-bold text-balance mb-6 text-primary">Nos services principaux</h2>
@@ -124,7 +124,7 @@ export default function InfogaePage() {
             </div>
             <LogoSlider />
             {/* CTA */}
-            <div className="px-2 md:px-20 py-16 bg-muted/30">
+            <div className="px-2 md:px-20 py-16 bg-gray-100">
                 <div className="mx-auto text-center bg-primary text-primary-foreground rounded-2xl p-10 shadow-lg mb-16">
                     <h2 className="text-2xl font-bold mb-4">Vous cherchez à améliorer votre service client ?</h2>
                     <p className="mb-6">Réduisez vos coûts et boostez vos ventes avec Call GAE.</p>

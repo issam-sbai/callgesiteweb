@@ -47,7 +47,7 @@ const services = [
 export default function InfogaePage() {
     return (
         <>
-            <div className="px-4 md:px-20 py-16 bg-muted/30">
+            <div className="px-4 md:px-20 py-16 bg-gray-100">
                 <div>
                     <Header />
                     {/* <div className="mx-auto mt-8 text-center bg-primary text-primary-foreground rounded-2xl p-10 shadow-lg ">

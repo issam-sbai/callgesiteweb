@@ -9,7 +9,7 @@ import Link from "next/link";
 export default function InfogaePage() {
     return (
         <>
-            <div className="px-2 md:px-20 py-16 bg-muted/30">
+            <div className="px-2 md:px-20 py-16 bg-gray-100">
                 <div>
                     <Header />
                 </div>

@@ -4,7 +4,7 @@ import Link from "next/link"
 
 export function InfoGae() {
     return (
-        <section id="apropos" className="py-20 bg-muted/30">
+        <section id="apropos" className="py-20 bg-gray-100">
             <div className="container mx-auto px-4">
                 <div className="grid lg:grid-cols-2 gap-16 items-center">
                     <div className="grid grid-cols-2 gap-4">

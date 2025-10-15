@@ -31,7 +31,7 @@ const team = [
 
 export default function TeamSection() {
     return (
-        <section className="py-20 bg-muted/30">
+        <section className="py-20 bg-gray-100">
             <div className="mx-auto text-center">
                 <h2 className="text-4xl font-bold text-gray-900 mb-10 text-center text-primary">Notre Équipe</h2>
                 <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-10">

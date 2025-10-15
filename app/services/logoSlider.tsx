@@ -4,7 +4,7 @@ import Slider from "react-infinite-logo-slider"
 
 const LogoSlider = () => {
   return (
-    <section className="py-16 bg-gradient-to-b from-background via-background/80 to-muted/40 text-center">
+    <section className="py-16 bg-gray-100 from-background via-background/80 to-muted/40 text-center ">
       <div className="container mx-auto px-6">
         {/* Section title */}
         <h2 className="text-3xl md:text-4xl font-bold text-primary mb-4">
