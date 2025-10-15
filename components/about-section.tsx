@@ -12,7 +12,7 @@ export function AboutSection() {
                 Une approche globale pour un service d'excellence
               </h2>
               <p className="text-lg text-muted-foreground leading-relaxed">
-                GAE Call se positionne comme un acteur majeur dans le domaine des centres d'appel au Maroc. Nous
+                Call GAE se positionne comme un acteur majeur dans le domaine des centres d'appel au Maroc. Nous
                 proposons des solutions durables et efficaces pour tous vos besoins de communication.
               </p>
               <p className="text-lg text-muted-foreground leading-relaxed">
@@ -61,7 +61,7 @@ export function AboutSection() {
             <div className="space-y-4">
               <img
                 src="/modern-call-center-office-interior-in-casablanca.jpg"
-                alt="Bureau moderne GAE Call"
+                alt="Bureau moderne Call GAE"
                 className="w-full h-64 object-cover rounded-lg"
               />
               <img

@@ -9,7 +9,7 @@ export function HeroSection() {
           <div className="space-y-8">
             <div className="space-y-4">
               <h1 className="text-4xl md:text-6xl font-bold text-balance leading-tight">
-                {/* GAE Call est votre partenaire de confiance pour tous vos{" "}
+                {/* est votre partenaire de confiance pour tous vos{" "}
                 <span className="text-primary">besoins d'appels</span> */}
                 Call GAE, votre partenaire de <span className="text-primary">confiance</span> en centre d’appel et  {" "}
                 <span className="text-primary">service client externalisé.</span>
@@ -59,7 +59,7 @@ export function HeroSection() {
             <div className="aspect-square bg-gradient-to-br from-primary/20 to-accent/30 rounded-2xl overflow-hidden">
               <img
                 src="/professional-call-center-team-working-in-modern-of.jpg"
-                alt="Équipe professionnelle GAE Call"
+                alt="Équipe professionnelle Call GAE"
                 className="w-full h-full object-cover"
               />
             </div>

@@ -62,7 +62,7 @@ export default function InfogaePage() {
                                 <div className="space-y-4">
                                     <img
                                         src="/modern-call-center-office-interior-in-casablanca.jpg"
-                                        alt="Bureau moderne GAE Call"
+                                        alt="Bureau moderne Call GAE"
                                         className="w-full h-64 object-cover rounded-lg"
                                     />
                                     <img

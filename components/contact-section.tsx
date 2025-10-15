@@ -76,6 +76,7 @@ export function ContactSection() {
                     href="https://maps.app.goo.gl/PT3UyNCk63Dt6nEBA"
                     target="_blank"
                     rel="noopener noreferrer"
+                    aria-label="View our location on Google Maps"
                   >
                     <MapPin className="h-6 w-6 text-primary mt-1" />
                   </a>
@@ -109,6 +110,7 @@ export function ContactSection() {
                   width="100%"
                   height="100%"
                   style={{ border: 0 }}
+                  title="Call GAE office location on Google Maps"
                   allowFullScreen
                   loading="lazy"
                   referrerPolicy="no-referrer-when-downgrade"

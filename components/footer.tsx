@@ -8,7 +8,7 @@ export function Footer() {
           <div className="space-y-6">
             <div className="flex items-center space-x-2">
               <Phone className="h-8 w-8" />
-              <span className="text-2xl font-bold">GAE Call</span>
+              <span className="text-2xl font-bold">Call gae</span>
             </div>
             <p className="text-primary-foreground/80 leading-relaxed">
               Votre partenaire de confiance pour tous vos besoins de centre d'appel à Casablanca. Excellence et
@@ -82,6 +82,7 @@ export function Footer() {
                   href="https://maps.app.goo.gl/PT3UyNCk63Dt6nEBA"
                   target="_blank"
                   rel="noopener noreferrer"
+                  aria-label="View our location on Google Maps"
                 >
                   <MapPin className="h-6 w-6  mt-1" />
                 </a>
@@ -100,7 +101,7 @@ export function Footer() {
         </div>
 
         <div className="border-t border-primary-foreground/20 mt-12 pt-8 text-center text-primary-foreground/60">
-          <p>&copy; 2025 GAE Call. Tous droits réservés. | Politique de confidentialité | Mentions légales</p>
+          <p>&copy; 2025 Call GAE. Tous droits réservés. | Politique de confidentialité | Mentions légales</p>
         </div>
       </div>
     </footer>
